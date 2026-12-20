@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+    </queries>
+    <application android:localeConfig="@xml/locales_config" android:name=".NativeApp" android:label="@string/app_name" android:description="@string/module_description"
+        android:icon="@drawable/icon" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".SettingsActivity" android:exported="false"/>
+        <activity android:name=".Dashboard" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <provider android:name=".LocalTranslationProvider"
+            android:authorities="com.adriano.traducaonativa.localtranslate"
+            android:exported="true" android:grantUriPermissions="false">
+            <grant-uri-permission android:path="/translate"/>
+        </provider>
+    </application>
+</manifest>

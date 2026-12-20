@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">Ideal Native</string>
+    <string name="module_description">Translates Android interface text in selected apps.</string>
+</resources>

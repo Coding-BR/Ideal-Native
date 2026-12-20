@@ -1,0 +1,27 @@
+<resources>
+    <string name="apps">Apps and games</string>
+    <string name="add">＋ Add app or game</string>
+    <string name="interface_label">Interface language</string>
+    <string name="system_lang">Use system language</string>
+    <string name="advanced">Advanced settings (Portuguese)</string>
+    <string name="origin">Source language</string>
+    <string name="destination">Translate to</string>
+    <string name="automatic">Detect automatically</string>
+    <string name="save">Save and enable</string>
+    <string name="cancel">Cancel</string>
+    <string name="pause">Disable</string>
+    <string name="off">Disabled</string>
+    <string name="active">Enabled</string>
+    <string name="pending">Approve in LSPosed</string>
+    <string name="loading">Connecting to LSPosed…</string>
+    <string name="unavailable">Enable Ideal Native in LSPosed.</string>
+    <string name="info">On-device translation • Models download over Wi-Fi</string>
+    <string name="hint">Approve each app in LSPosed and reopen it. Games that render text as images may not work.</string>
+    <string name="detect_hint">Detection selects one language per app. If incorrect, choose the source language. The first download may take time.</string>
+    <string name="search">Search apps or games</string>
+    <string name="different">Choose different languages.</string>
+    <string name="reopen">Reopen the selected app.</string>
+    <string name="download">Preparing models over Wi-Fi…</string>
+    <string name="failed">Could not finish. Check Wi-Fi and LSPosed.</string>
+    <string name="empty">Select an app to start.</string>
+</resources>

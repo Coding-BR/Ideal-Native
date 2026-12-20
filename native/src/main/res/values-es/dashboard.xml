@@ -1,0 +1,28 @@
+<resources>
+    <string name="apps">Apps y juegos</string>
+    <string name="add">＋ Añadir app o juego</string>
+    <string name="interface_label">Idioma de la interfaz</string>
+    <string name="system_lang">Usar idioma del sistema</string>
+    <string name="advanced">Opciones avanzadas (portugués)</string>
+    <string name="origin">Idioma de origen</string>
+    <string name="destination">Traducir al</string>
+    <string name="automatic">Detectar automáticamente</string>
+    <string name="save">Guardar y activar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="pause">Desactivar</string>
+    <string name="off">Desactivado</string>
+    <string name="active">Activo</string>
+    <string name="pending">Autoriza en LSPosed</string>
+    <string name="loading">Conectando con LSPosed…</string>
+    <string name="unavailable">Activa Ideal Native en LSPosed.</string>
+    <string name="info">Traducción local • Modelos por Wi-Fi</string>
+    <string name="hint">Autoriza cada app en LSPosed y vuelve a abrirla. Los juegos con texto en imágenes pueden no funcionar.</string>
+    <string name="detect_hint">Se detecta un idioma por app. Si es incorrecto, elige el idioma de origen. La primera descarga puede tardar.</string>
+    <string name="search">Buscar app o juego</string>
+    <string name="different">Elige idiomas diferentes.</string>
+    <string name="reopen">Vuelve a abrir la app seleccionada.</string>
+    <string name="download">Preparando modelos por Wi-Fi…</string>
+    <string name="failed">No se pudo completar. Comprueba el Wi-Fi y LSPosed.</string>
+    <string name="empty">Elige una app para comenzar.</string>
+    <string name="module_description">Traduce la interfaz de las aplicaciones seleccionadas.</string>
+</resources>

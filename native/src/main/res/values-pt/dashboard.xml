@@ -1,0 +1,28 @@
+<resources>
+    <string name="apps">Apps e jogos</string>
+    <string name="add">＋ Adicionar app ou jogo</string>
+    <string name="interface_label">Idioma da interface</string>
+    <string name="system_lang">Usar idioma do sistema</string>
+    <string name="advanced">Opções avançadas (português)</string>
+    <string name="origin">Idioma original</string>
+    <string name="destination">Traduzir para</string>
+    <string name="automatic">Detectar automaticamente</string>
+    <string name="save">Salvar e ativar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="pause">Desativar</string>
+    <string name="off">Desativado</string>
+    <string name="active">Ativo</string>
+    <string name="pending">Autorize no LSPosed</string>
+    <string name="loading">Conectando ao LSPosed…</string>
+    <string name="unavailable">Ative o Ideal Native no LSPosed.</string>
+    <string name="info">Tradução local • Modelos baixados por Wi-Fi</string>
+    <string name="hint">Autorize cada app no LSPosed e reabra-o. Jogos que desenham o texto como imagem podem não funcionar.</string>
+    <string name="detect_hint">A detecção escolhe um idioma por app. Se errar, selecione o idioma original. O primeiro download pode demorar.</string>
+    <string name="search">Buscar app ou jogo</string>
+    <string name="different">Escolha idiomas diferentes.</string>
+    <string name="reopen">Reabra o app selecionado.</string>
+    <string name="download">Preparando modelos por Wi-Fi…</string>
+    <string name="failed">Não foi possível concluir. Confira o Wi-Fi e o LSPosed.</string>
+    <string name="empty">Escolha um app para começar.</string>
+    <string name="module_description">Traduz textos da interface Android nos apps selecionados.</string>
+</resources>
